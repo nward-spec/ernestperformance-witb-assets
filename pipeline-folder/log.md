@@ -17,6 +17,14 @@ Columns: date | player | event | theme | outro | published
 | 2026-09-14 | - | no event | - | - | - |
 | 2026-09-21 | J.J. Spaun | BMW PGA Championship (DP World) | slate | 2 | yes |
 | 2026-09-28 | Chris Gotterup | Presidents Cup standout | zone | 3 | yes, published 2026-09-29 |
+| 2026-10-05 | - | nothing countable finished (restored from run branch) | - | - | - |
+| 2026-10-12 | - | Baycurrent (Brennan, six-month rule) / Open de Espana final not confirmed (restored) | - | - | - |
+| 2026-10-19 | Eugenio Chacarra | DP World India Championship (DP World) | - | - | no, not built (restored) |
+| 2026-10-26 | Yuto Katsuragawa | Genesis Championship (DP World) | - | - | no, not built (restored) |
+| 2026-11-02 | - | no countable event finished; Smotherman (Bermuda) offered (restored) | - | - | - |
+| 2026-11-09 | - | no event finished; Novak (Mexico Open) offered, unbuilt (restored) | - | - | - |
+| 2026-11-16 | Tyrrell Hatton | DP World Tour Championship (DP World) | - | - | no, not built (restored) |
+| 2026-11-23 | - | no event finished (RSM Classic final round not yet played); Ramey (Austin, 16 Nov) offered, unbuilt | - | - | - |
 
 ## Reading it
 
