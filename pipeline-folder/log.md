@@ -25,6 +25,7 @@ Columns: date | player | event | theme | outro | published
 | 2026-11-09 | - | no event finished; Novak (Mexico Open) offered, unbuilt (restored) | - | - | - |
 | 2026-11-16 | Tyrrell Hatton | DP World Tour Championship (DP World) | - | - | no, not built (restored) |
 | 2026-11-23 | - | no event finished (RSM Classic final round not yet played); Ramey (Austin, 16 Nov) offered, unbuilt | - | - | - |
+| 2026-11-30 | Nicolai von Dellingshausen | BMW Australian PGA Championship (DP World) | - | - | no, not built: no current bag (newest June 2025), photo path unchanged. Penge (RSM, Mon 23 Nov playoff) also offered, unbuilt |
 
 ## Reading it
 
