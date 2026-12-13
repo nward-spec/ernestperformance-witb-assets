@@ -27,6 +27,7 @@ Columns: date | player | event | theme | outro | published
 | 2026-11-23 | - | no event finished (RSM Classic final round not yet played); Ramey (Austin, 16 Nov) offered, unbuilt | - | - | - |
 | 2026-11-30 | Nicolai von Dellingshausen | BMW Australian PGA Championship (DP World) | - | - | no, not built: no current bag (newest June 2025), photo path unchanged. Penge (RSM, Mon 23 Nov playoff) also offered, unbuilt |
 | 2026-12-07 | Joaquin Niemann | ISPS Handa Australian Open (DP World) | - | - | no, not built: newest bag is LIV New York, Aug 2026 (single secondary source); photo-path test denied again |
+| 2026-12-14 | - | nothing countable finished at run time: Mauritius Open (DP World) final round in progress, Forrest led by one after 54; Grant Thornton (team) unfinished; Hero (Scheffler, 6 Dec) unofficial and Scheffler within six months | - | - | - |
 
 ## Reading it
 
