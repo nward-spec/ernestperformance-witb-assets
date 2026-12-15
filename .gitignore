@@ -1,0 +1,11 @@
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
